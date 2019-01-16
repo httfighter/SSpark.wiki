@@ -1,4 +1,5 @@
 程序运行结束后查看日志
+
 1、日志聚合开关，命令查看
 开关：yarn.log-aggregation-enable
 后台命令：yarn logs -applicationId <app ID>
