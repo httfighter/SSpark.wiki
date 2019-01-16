@@ -6,7 +6,7 @@
 日志存放目录： {yarn.nodemanager.remote-app-log-dir}/${user}/{yarn.nodemanager.remote-app-log-dir-suffix}
 
 2、需要额外安装Spark HistoryServer和Yarn的jobHistory
-   配置项：
+  
    yarn.log.server.url = http://host:port/jobhistory/logs     
    spark.yarn.historyServer.address=host:port                 
    spark.eventLog.enabled=true
