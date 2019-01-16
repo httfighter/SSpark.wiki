@@ -5,7 +5,6 @@
     开关：yarn.log-aggregation-enable
     后台命令：yarn logs -applicationId <app ID>
     日志存放目录： {yarn.nodemanager.remote-app-log-dir}/${user}/{yarn.nodemanager.remote-app-log-dir-suffix}
-
 2、需要额外安装Spark HistoryServer和Yarn的jobHistory
   
    yarn.log.server.url = http://host:port/jobhistory/logs     
