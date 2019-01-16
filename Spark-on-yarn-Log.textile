@@ -10,7 +10,7 @@
    yarn.log.server.url = http://host:port/jobhistory/logs     
    spark.yarn.historyServer.address=host:port                 
    spark.eventLog.enabled=true
-   spark.eventLog.dir                  // 本地或hdfs
+   spark.eventLog.dir                  // 本地或hdfs,本地路径有局限，最好配置hdfs目录
    spark.history.fs.logDirectory       // 与上面的目录相同
    spark.yarn.historyServer.allowTracking=true   
 
