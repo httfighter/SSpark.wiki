@@ -18,8 +18,9 @@
      三、内存占用
      四、性能对比
      java篇
-`    
-public static void main(String[] args) {
+    `    
+
+         public static void main(String[] args) {
         int count = 100000;
         ArrayList aL = new ArrayList<Integer>();
         LinkedList lL = new LinkedList<Integer>();
