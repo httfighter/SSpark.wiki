@@ -46,7 +46,9 @@
    t3: 1575704137245
    ArrayList remove last index time: 3
    LinkedList remove last index time: 2
+
 将count设置为百万千万级别时，
+
    t1 :1575705026105
    t2: 1575705026129
    t3: 1575705026194
