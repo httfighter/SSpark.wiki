@@ -18,7 +18,7 @@
      三、内存占用
      四、性能对比
      java篇
-> 
+测试代码：
      public static void main(String[] args) {
         int count = 100000;
         ArrayList aL = new ArrayList<Integer>();
@@ -39,13 +39,19 @@
         System.out.println("LinkedList remove last index time: " + (t3 - t2));
 
     }
+   t1 :1575704137240
+   t2: 1575704137243
+   t3: 1575704137245
+   ArrayList remove last index time: 3
+   LinkedList remove last index time: 2
+将count设置为百万千万级别时，
+   t1 :1575705026105
+   t2: 1575705026129
+   t3: 1575705026194
+   ArrayList remove last index time: 24
+   LinkedList remove last index time: 65
 
->   t1 :1575704137240
->   t2: 1575704137243
->   t3: 1575704137245
->   ArrayList remove last index time: 3
->   LinkedList remove last index time: 2
-
+    无论是删除中间数据还是末尾数据，LinkedList花费的时间更多。因为LinkedList遍历的速度要慢，即使ArrayList要进行数组复制。所以数据量达到一定级别还是ArrayList要快。
 
 
 
