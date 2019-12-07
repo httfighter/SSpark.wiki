@@ -18,7 +18,6 @@
        ConcurrentHashMap:
        Hashtable:同步，不允许Null
      Map的底层实现原理是什么？？？？ 
-![java容器总结](https://user-gold-cdn.xitu.io/2018/4/16/162cc35a910dc958?imageslim)
 
     二、scala容器
 
