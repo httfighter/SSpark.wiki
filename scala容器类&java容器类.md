@@ -18,9 +18,8 @@
      三、内存占用
      四、性能对比
      java篇
-    `    
-
-         public static void main(String[] args) {
+> 
+     public static void main(String[] args) {
         int count = 100000;
         ArrayList aL = new ArrayList<Integer>();
         LinkedList lL = new LinkedList<Integer>();
@@ -40,15 +39,12 @@
         System.out.println("LinkedList remove last index time: " + (t3 - t2));
 
     }
-`
-    `
 
-`
-> t1 :1575704137240
-t2: 1575704137243
-t3: 1575704137245
-ArrayList remove last index time: 3
-LinkedList remove last index time: 2
+>   t1 :1575704137240
+>   t2: 1575704137243
+>   t3: 1575704137245
+>   ArrayList remove last index time: 3
+>   LinkedList remove last index time: 2
 
 
 
