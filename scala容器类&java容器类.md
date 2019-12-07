@@ -1,0 +1,57 @@
+    要想做上层的优化，基础很重要。上层再复杂的对象类型也是由scala或java语言里面基础的数据类型组成。数据要运行势必要加载到内存，而且很多时候需要存储在内存中，用来加速程序的运行速度。那么，语言里面的容器类就登场了，容器选择的是否合适很影响程序的性能。要进行正确的选择，就要知己知彼。既要知道容器内存放数据的规模，你要对容器里的数据执行什么操作，还要知道容器的构建和各种方法执行的原理和效率，才能选择合适的容器类，避免因容器选择不当造成的性能损失。
+    一、java容器
+    先看大类，分为两种collection和Map，这两者是并行的，不要弄错哦。不能存储基本数据类型。
+    collection：
+      List：
+         ArrayList:底层数据结构是数组
+         LinkedList:底层数据结构是双向链表
+         Vector:
+      Set:
+          
+     Map:
+   
+    二、scala容器
+
+
+
+
+     三、内存占用
+     四、性能对比
+     java篇
+`    public static void main(String[] args) {
+        int count = 100000;
+        ArrayList aL = new ArrayList<Integer>();
+        LinkedList lL = new LinkedList<Integer>();
+        while (count > 0) {
+            aL.add(count);
+            lL.add(count);
+            count --;
+        }
+
+        long t1 = System.currentTimeMillis();
+        aL.remove(new Integer(count/2));
+        long t2 = System.currentTimeMillis();
+        lL.remove(new Integer(count/2));
+        long t3 = System.currentTimeMillis();
+        System.out.println("t1 :" + t1 + "\n" + "t2: " + t2 + "\n" + "t3: " + t3);
+        System.out.println("ArrayList remove last index time: " + (t2 - t1));
+        System.out.println("LinkedList remove last index time: " + (t3 - t2));
+
+    }`
+    `t1 :1575704137240
+t2: 1575704137243
+t3: 1575704137245
+ArrayList remove last index time: 3
+LinkedList remove last index time: 2`
+
+
+
+
+
+
+
+
+
+
+
+
