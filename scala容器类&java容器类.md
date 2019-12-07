@@ -56,7 +56,7 @@
    LinkedList remove last index time: 65
 
     无论是删除中间数据还是末尾数据，LinkedList花费的时间更多。
-  因为LinkedList遍历的速度要慢，即使ArrayList要进行数组复制。所以数据量达到一定级别还是ArrayList要快。
+因为LinkedList遍历的速度要慢，即使ArrayList要进行数组复制。所以数据量达到一定级别还是ArrayList要快。
 
 
 
