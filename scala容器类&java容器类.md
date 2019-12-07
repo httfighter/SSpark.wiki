@@ -19,6 +19,7 @@
      四、性能对比
      java篇
 测试代码：
+
      public static void main(String[] args) {
         int count = 100000;
         ArrayList aL = new ArrayList<Integer>();
@@ -39,6 +40,7 @@
         System.out.println("LinkedList remove last index time: " + (t3 - t2));
 
     }
+
    t1 :1575704137240
    t2: 1575704137243
    t3: 1575704137245
