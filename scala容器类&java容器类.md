@@ -42,13 +42,13 @@
     }
 `
     `
-t1 :1575704137240
+
+`
+> t1 :1575704137240
 t2: 1575704137243
 t3: 1575704137245
 ArrayList remove last index time: 3
 LinkedList remove last index time: 2
-`
-
 
 
 
