@@ -9,7 +9,6 @@ parquet相关配置：
     }
 
 @Deprecated
-
     public static int getBlockSize(Configuration configuration) {
         return configuration.getInt("parquet.block.size", 134217728);
     }
