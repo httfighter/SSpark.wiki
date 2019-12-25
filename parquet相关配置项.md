@@ -24,3 +24,5 @@ parquet相关配置：
     public static int getDictionaryPageSize(Configuration configuration) {
         return configuration.getInt("parquet.dictionary.page.size", 1048576);
     }
+
+    long minAllocation = conf.getLong("parquet.memory.min.chunk.size", 1048576L);
