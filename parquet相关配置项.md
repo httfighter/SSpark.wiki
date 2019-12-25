@@ -7,6 +7,7 @@ parquet相关配置：
     public static int getMaxRowCountForPageSizeCheck(Configuration configuration) {
         return configuration.getInt("parquet.page.size.row.check.max", 10000);
     }
+
 @Deprecated
     public static int getBlockSize(Configuration configuration) {
         return configuration.getInt("parquet.block.size", 134217728);
